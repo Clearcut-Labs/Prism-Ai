@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * PRISM AI — DEDICATED LOGIN & REGISTER PAGE CONTROLLER (login.html)
+ * PRISM AI  -  DEDICATED LOGIN & REGISTER PAGE CONTROLLER (login.html)
  * ============================================================================
  */
 

@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * PRISM AI — API CONNECTIONS & BACKEND INTEGRATION HUB
+ * PRISM AI  -  API CONNECTIONS & BACKEND INTEGRATION HUB
  * ============================================================================
  *
  * Dedicated space to wire real API endpoints, local Ollama servers, OAuth

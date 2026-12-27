@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * PRISM AI — AI COMPLETION & STUDIO WRITING SERVICE
+ * PRISM AI  -  AI COMPLETION & STUDIO WRITING SERVICE
  * ============================================================================
  *
  * Routes requests through js/api-connections.js using separate AI settings
@@ -45,7 +45,7 @@
         "Prism Chat and Prism Studio keep **separate AI settings**, just like the Windows release:\n\n" +
         "1. **Local AI with Ollama**: Set mode to **Local Ollama** (`http://localhost:11434/api/chat`) and pick a model installed on your machine (e.g. `llama3.2`).\n" +
         "2. **Cloud BYOK**: Set mode to **Cloud API** and provide your own key for **Google Gemini**, **Anthropic**, or **OpenAI** (or edit `js/api-connections.js`).\n\n" +
-        "> *Sample response — click **API Connections** in the sidebar to configure Prism Chat and Prism Studio independently.*"
+        "> *Sample response  -  click **API Connections** in the sidebar to configure Prism Chat and Prism Studio independently.*"
       );
     }
 
@@ -61,7 +61,7 @@
         "  - Primary definitions and assumptions\n" +
         "  - Open contradictions to verify against original papers\n" +
         "- **Next Step**: Click **+ Add to Notes** or send prose directly to **Prism Studio** for LaTeX & Tectonic PDF compilation.\n\n" +
-        "> *Sample response — no web search or live citation verification is active in sample mode.*"
+        "> *Sample response  -  no web search or live citation verification is active in sample mode.*"
       );
     }
 

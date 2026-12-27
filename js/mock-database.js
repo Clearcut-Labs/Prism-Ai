@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * PRISM AI — TEMPORARY MOCK DATABASE (FAKE USERS, OAUTH ACCOUNTS & SEED DATA)
+ * PRISM AI  -  TEMPORARY MOCK DATABASE (FAKE USERS, OAUTH ACCOUNTS & SEED DATA)
  * ============================================================================
  *
  * Used while your real backend database is not connected yet.
@@ -177,10 +177,10 @@
               timestamp: "Yesterday",
               content:
                 "Reviewers typically evaluate four concrete pillars in a quantitative methodology:\n\n" +
-                "1. **Reproducibility** — Exact hyperparameters, dataset splits, and preprocessing steps.\n" +
-                "2. **Baseline Fairness** — Identical evaluation budgets across compared systems.\n" +
-                "3. **Statistical Rigor** — Confidence intervals, variance across seeds, and clear ablation controls.\n" +
-                "4. **Failure Analysis** — Transparent edge cases where the proposed formulation underperforms."
+                "1. **Reproducibility**  -  Exact hyperparameters, dataset splits, and preprocessing steps.\n" +
+                "2. **Baseline Fairness**  -  Identical evaluation budgets across compared systems.\n" +
+                "3. **Statistical Rigor**  -  Confidence intervals, variance across seeds, and clear ablation controls.\n" +
+                "4. **Failure Analysis**  -  Transparent edge cases where the proposed formulation underperforms."
             }
           ]
         }

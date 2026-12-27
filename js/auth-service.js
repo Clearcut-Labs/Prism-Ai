@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * PRISM AI — AUTHENTICATION SERVICE (EMAIL/PASSWORD + GOOGLE / MICROSOFT / GITHUB)
+ * PRISM AI  -  AUTHENTICATION SERVICE (EMAIL/PASSWORD + GOOGLE / MICROSOFT / GITHUB)
  * ============================================================================
  */
 
