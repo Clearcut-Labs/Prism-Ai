@@ -32,9 +32,26 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2800&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=%3E+prism+chat+--project+literature-review+%28Ollama%3A+local%29;%3E+prism+studio+open+paper.tex+%2B+references.bib;%3E+tectonic+compile+paper.tex+%E2%86%92+paper.pdf+%280+errors%29" alt="Prism AI workflow terminal demo">
 </p>
 
-[![Prism Chat browser preview in sample mode](https://raw.githubusercontent.com/clearcut-labs/Prism-Ai/Main/assets/identity/prism-chat-browser-preview.png)](https://clearcut-labs.github.io/Prism-Ai/workspace.html?mode=chat)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><strong>Prism Chat</strong></p>
+      <a href="https://clearcut-labs.github.io/Prism-Ai/workspace.html?mode=chat">
+        <img src="assets/identity/prism-chat-browser-preview.png" width="100%" alt="Prism Chat sample-mode browser preview showing research projects, conversation, and notes">
+      </a>
+      <p align="center"><sub>Projects, conversations, source notes, and Markdown drafts.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><strong>Prism Studio</strong></p>
+      <a href="https://clearcut-labs.github.io/Prism-Ai/workspace.html?mode=studio">
+        <img src="assets/identity/prism-studio-browser-preview.png" width="100%" alt="Prism Studio sample-mode browser preview showing LaTeX writing and document tools">
+      </a>
+      <p align="center"><sub>LaTeX papers, presentations, references, and PDF workflow.</sub></p>
+    </td>
+  </tr>
+</table>
 
-<p align="center"><em>Click the preview above to launch the interactive browser workspace in sample mode.</em></p>
+<p align="center"><em>Both images show sample-mode browser previews, not screenshots of the packaged Windows applications. Click either preview to explore that browser workflow.</em></p>
 
 ---
 

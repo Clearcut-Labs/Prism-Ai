@@ -1,7 +1,7 @@
 # Repository security and typography audit
 
 **Audit date:** 2026-11-09  
-**Repository:** `prismai-labs/Prism-Ai`  
+**Repository:** `Clearcut-Labs/Prism-Ai`  
 **Reviewed default branch:** `Main`
 
 ## Git history review
