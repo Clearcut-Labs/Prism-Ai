@@ -108,7 +108,7 @@ def main() -> int:
             continue
         content = path.read_text(encoding="utf-8")
         relative = path.relative_to(ROOT)
-        require(" - " not in content, f"{relative} contains an em dash.", errors)
+        require(chr(0x2014) not in content, f"{relative} contains an em dash.", errors)
         require(EMOJI.search(content) is None, f"{relative} contains an emoji.", errors)
 
     if errors:
