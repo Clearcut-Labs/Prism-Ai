@@ -12,11 +12,11 @@
     version: '3.2.0',
     bytes: 31143162,
     sha256Short: 'dccb7877…35045f',
-    installerUrl: 'https://github.com/prismai-labs/Prism-Ai/releases/download/v3.2.0-windows-setup/Prism-3.2.0-Setup.exe',
-    sumsUrl: 'https://github.com/prismai-labs/Prism-Ai/blob/Main/SHA256SUMS',
-    releaseUrl: 'https://github.com/prismai-labs/Prism-Ai/releases/latest',
-    changelogUrl: 'https://github.com/prismai-labs/Prism-Ai/blob/Main/CHANGELOG.md',
-    securityUrl: 'https://github.com/prismai-labs/Prism-Ai/security/advisories/new'
+    installerUrl: 'https://github.com/Clearcut-Labs/Prism-Ai/releases/download/v3.2.0-windows-setup/Prism-3.2.0-Setup.exe',
+    sumsUrl: 'https://github.com/Clearcut-Labs/Prism-Ai/blob/Main/SHA256SUMS',
+    releaseUrl: 'https://github.com/Clearcut-Labs/Prism-Ai/releases/latest',
+    changelogUrl: 'https://github.com/Clearcut-Labs/Prism-Ai/blob/Main/CHANGELOG.md',
+    securityUrl: 'https://github.com/Clearcut-Labs/Prism-Ai/security/advisories/new'
   };
   const downloadUrl = release.installerUrl;
   const sizeLabel = `${(release.bytes / 1000000).toFixed(1)} MB`;
@@ -730,7 +730,7 @@ ${sampleNote}`
           : 'The browser could not connect to Ollama. Check the address, server, and browser access settings.');
       aiConnection = {
         status: 'error',
-        message: `${detail} Start Ollama and allow https://prismai-labs.github.io in OLLAMA_ORIGINS if the browser blocks the request.`
+        message: `${detail} Start Ollama and allow https://clearcut-labs.github.io in OLLAMA_ORIGINS if the browser blocks the request.`
       };
       saveAIConfig();
       if (!silent) toast('Could not connect to Ollama. Check the setup notes in Settings.');
@@ -1321,7 +1321,7 @@ ${sampleNote}`
           </table>
         </div>
         <p class="tiny">The installation guide does not yet list a specific Windows version or hardware minimum.</p>
-        <div class="landing-actions"><a class="download-link" href="https://github.com/prismai-labs/Prism-Ai/releases/latest" target="_blank" rel="noopener noreferrer">Get the Windows app</a><a class="button-link" href="https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/installation.md" target="_blank" rel="noopener noreferrer">Check installation details on GitHub</a></div>
+        <div class="landing-actions"><a class="download-link" href="https://github.com/Clearcut-Labs/Prism-Ai/releases/latest" target="_blank" rel="noopener noreferrer">Get the Windows app</a><a class="button-link" href="https://github.com/Clearcut-Labs/Prism-Ai/blob/Main/docs/installation.md" target="_blank" rel="noopener noreferrer">Check installation details on GitHub</a></div>
       </section>
       <section class="landing-section" aria-labelledby="faq-title">
         <div class="section-heading"><span class="eyebrow">Questions</span><h2 id="faq-title">Common questions.</h2></div>
@@ -1339,11 +1339,11 @@ ${sampleNote}`
       <section class="landing-close">
         <h2>Install it for Windows, or try the demo first.</h2>
         <p>v${esc(release.version)} · ${esc(sizeLabel)} · unsigned installer. The browser demo stays open in this tab, so you can compare before you download.</p>
-        <div class="landing-actions"><a class="download-link download-primary" href="${esc(downloadUrl)}" target="_blank" rel="noopener noreferrer">Download for Windows</a><a class="button-link" href="browser-demo.html">Try the live demo</a><a class="button-link" href="https://github.com/prismai-labs/Prism-Ai" target="_blank" rel="noopener noreferrer">View on GitHub</a></div>
+        <div class="landing-actions"><a class="download-link download-primary" href="${esc(downloadUrl)}" target="_blank" rel="noopener noreferrer">Download for Windows</a><a class="button-link" href="browser-demo.html">Try the live demo</a><a class="button-link" href="https://github.com/Clearcut-Labs/Prism-Ai" target="_blank" rel="noopener noreferrer">View on GitHub</a></div>
       </section>
       <footer class="public-footer">
         <a class="public-wordmark" href="#top">Prism <span>AI</span></a>
-        <nav aria-label="Footer navigation"><a href="browser-demo.html">Browser demo</a><a href="#workflows">Workflows</a><a href="security.html">Security and Privacy</a><a href="https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/README.md" target="_blank" rel="noopener noreferrer">Documentation</a><a href="https://github.com/prismai-labs/Prism-Ai/blob/Main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog</a><a href="https://github.com/prismai-labs/Prism-Ai/blob/Main/project/ROADMAP.md" target="_blank" rel="noopener noreferrer">Roadmap</a><a href="https://github.com/prismai-labs/Prism-Ai/releases/latest" target="_blank" rel="noopener noreferrer">Windows releases</a></nav>
+        <nav aria-label="Footer navigation"><a href="browser-demo.html">Browser demo</a><a href="#workflows">Workflows</a><a href="security.html">Security and Privacy</a><a href="https://github.com/Clearcut-Labs/Prism-Ai/blob/Main/docs/README.md" target="_blank" rel="noopener noreferrer">Documentation</a><a href="https://github.com/Clearcut-Labs/Prism-Ai/blob/Main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog</a><a href="https://github.com/Clearcut-Labs/Prism-Ai/blob/Main/project/ROADMAP.md" target="_blank" rel="noopener noreferrer">Roadmap</a><a href="https://github.com/Clearcut-Labs/Prism-Ai/releases/latest" target="_blank" rel="noopener noreferrer">Windows releases</a></nav>
       </footer>
       <aside class="mobile-landing-cta" id="mobileLandingCta" aria-label="Browser demo action" ${mobileCtaDismissed ? 'hidden' : ''}>
         <a class="download-link" href="browser-demo.html">Try the demo</a>
@@ -1397,7 +1397,7 @@ ${sampleNote}`
           <div class="toolbar">${button('Connect and find models', 'connectAI', 'class="primary"')}${button('Disconnect', 'disconnectAI', aiConfig.enabled ? '' : 'disabled')}${retryControl}</div>
           ${connectionSkeleton}<p id="aiConnectionMessage" class="connection-note ${aiConnection.status}" role="status">${esc(aiConnection.message)}</p>
           <details class="setup-details"><summary>How to connect Ollama on Windows</summary>
-            <ol><li>Install and open <a href="https://ollama.com/download/windows" target="_blank" rel="noopener noreferrer">Ollama for Windows</a>.</li><li>Make sure at least one model is installed. You can run <code>ollama list</code> in PowerShell to check.</li><li>Allow this website to contact your local Ollama server. In PowerShell, run <code>setx OLLAMA_ORIGINS "https://prismai-labs.github.io"</code>.</li><li>Quit Ollama from its system-tray icon, then open it again so the new setting takes effect.</li><li>Return here and select <strong>Connect and find models</strong>. Choose an installed model from the list.</li></ol>
+            <ol><li>Install and open <a href="https://ollama.com/download/windows" target="_blank" rel="noopener noreferrer">Ollama for Windows</a>.</li><li>Make sure at least one model is installed. You can run <code>ollama list</code> in PowerShell to check.</li><li>Allow this website to contact your local Ollama server. In PowerShell, run <code>setx OLLAMA_ORIGINS "https://clearcut-labs.github.io"</code>.</li><li>Quit Ollama from its system-tray icon, then open it again so the new setting takes effect.</li><li>Return here and select <strong>Connect and find models</strong>. Choose an installed model from the list.</li></ol>
             <p class="tiny">The hosted browser preview requires the website origin to be allowed by Ollama. For other hosting URLs, replace the origin in the command with the exact URL shown in your browser.</p>
           </details>
         </section>
@@ -2139,7 +2139,7 @@ ${sampleNote}`
     if (view) {
       view.innerHTML = '<div class="page container"><h1>Open Prism AI in its own tab</h1>' +
         '<p>This workspace will not run inside another site frame. Open it directly to keep your saved projects private.</p>' +
-        '<p><a href="https://prismai-labs.github.io/Prism-Ai/" target="_blank" rel="noopener noreferrer">Open the Prism AI workspace</a></p></div>';
+        '<p><a href="https://clearcut-labs.github.io/Prism-Ai/" target="_blank" rel="noopener noreferrer">Open the Prism AI workspace</a></p></div>';
     }
     return;
   }

@@ -24,7 +24,7 @@
 
 ## Project and community
 
-[Project structure](PROJECT_STRUCTURE.md) · [Roadmap](../project/ROADMAP.md) · [Contributing](../CONTRIBUTING.md) · [Support](support.md) · [Discussions](https://github.com/prismai-labs/Prism-Ai/discussions)
+[Project structure](PROJECT_STRUCTURE.md) · [Roadmap](../project/ROADMAP.md) · [Contributing](../CONTRIBUTING.md) · [Support](support.md) · [Discussions](https://github.com/Clearcut-Labs/Prism-Ai/discussions)
 
 ## Repository maintenance
 
