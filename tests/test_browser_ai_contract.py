@@ -302,7 +302,7 @@ class BrowserAIContractTests(unittest.TestCase):
         browser_demo = (ROOT / "browser-demo.html").read_text(encoding="utf-8")
         self.assertIn('rel="canonical" href="https://clearcut-labs.github.io/Prism-Ai/browser-demo.html"', browser_demo)
         self.assertIn("noscript", browser_demo)
-        self.assertIn('rel="icon" type="image/svg+xml" href="assets/images/prism-mark.svg"', index)
+        self.assertIn('rel="icon" type="image/svg+xml" href="assets/identity/favicon.svg"', index)
         self.assertIn('name="description"', (ROOT / "login.html").read_text(encoding="utf-8"))
         workspace = (ROOT / "workspace.html").read_text(encoding="utf-8")
         self.assertIn('id="workspace-main"', workspace)

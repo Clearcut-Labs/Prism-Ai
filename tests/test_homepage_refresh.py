@@ -29,13 +29,14 @@ class HomepageRefreshTests(unittest.TestCase):
         self.assertIn('.site-header.is-scrolled .site-header-inner', self.css)
 
     def test_hero_has_one_primary_demo_action_and_windows_action(self) -> None:
-        self.assertIn('hero-primary-cta', self.html)
-        self.assertIn('Explore the interactive demo', self.html)
-        self.assertIn('hero-secondary-cta', self.html)
-        self.assertIn('href="#windows-download"', self.html)
-        self.assertIn('class="hero-highlights"', self.html)
-        self.assertIn('class="headline-accent"', self.html)
-        self.assertIn('class="workspace-preview-panel"', self.html)
+        self.assertIn('class="identity-primary"', self.html)
+        self.assertIn('Explore Chat preview', self.html)
+        self.assertIn('Get Prism for Windows', self.html)
+        self.assertIn('href="https://github.com/Clearcut-Labs/Prism-Ai/releases/latest"', self.html)
+        self.assertIn('class="identity-actions"', self.html)
+        self.assertIn('class="identity-preview"', self.html)
+        self.assertIn('Chat preview', self.html)
+        self.assertIn('Studio preview', self.html)
 
     def test_hero_and_preview_have_motion_styles(self) -> None:
         for animation in ("prism-hero-rise", "prism-panel-float", "prism-dot-pulse", "prism-grid-drift"):
