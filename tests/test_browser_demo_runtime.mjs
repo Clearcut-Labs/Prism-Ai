@@ -167,7 +167,7 @@ assert.ok(browserDemoHtml.includes('src="assets/images/prism-mark.svg"'), "inter
 assert.ok(browserDemoHtml.includes('rel="icon" type="image/svg+xml" href="assets/images/prism-mark.svg"'), "interactive demo should use the Prism mark as its browser tab icon");
 assert.ok(siteHomeHtml.includes('href="browser-demo.html"'), "the marketing homepage should link to the interactive demo");
 assert.ok(!siteHomeHtml.includes('href="browser-demo.html#demo"'), "the marketing homepage should not jump to a demo anchor");
-assert.ok(siteHomeHtml.includes('href="assets/images/prism-mark.svg"'), "the site homepage should use the official Prism mark as its browser tab icon");
+assert.ok(siteHomeHtml.includes('rel="icon" type="image/svg+xml" href="assets/identity/favicon.svg"'), "the site homepage should use the official Prism AI favicon as its browser tab icon");
 assert.ok(pagesHtml.includes('rel="icon" type="image/svg+xml" href="../assets/images/prism-mark.svg"'), "GitHub Pages should use the Prism mark as its browser tab icon");
 assert.ok(browserDemoHtml.includes('href="index.html" aria-label="Return to the Prism AI website"'), "the interactive demo should link back to the main website");
 assert.ok(!readFileSync(`${root}/index.html`, "utf8").includes('id="connectionBadge"'), "the website homepage must be distinct from the interactive demo shell");
