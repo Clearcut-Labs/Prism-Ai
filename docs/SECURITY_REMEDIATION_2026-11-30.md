@@ -1,7 +1,7 @@
 # PRISM AI browser security remediation record
 
 **Date:** November 30, 2026  
-**Repository:** `prismai-labs/Prism-Ai`  
+**Repository:** `Clearcut-Labs/Prism-Ai`  
 **Base commit:** `9626393ba2a5945bac531ecea1ff5bbd74d184de`  
 **Target:** Public static browser workspace only
 

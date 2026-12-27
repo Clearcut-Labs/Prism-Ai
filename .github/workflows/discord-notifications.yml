@@ -47,7 +47,7 @@ jobs:
           color = 0x7660CE
           title = "PRISM AI GitHub update"
           description = "A repository event was recorded."
-          url = event.get("repository", {}).get("html_url", "https://github.com/prismai-labs/Prism-Ai")
+          url = event.get("repository", {}).get("html_url", "https://github.com/Clearcut-Labs/Prism-Ai")
           fields = []
 
           if event_name == "push":
