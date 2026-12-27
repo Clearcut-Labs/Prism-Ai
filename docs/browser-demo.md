@@ -2,7 +2,7 @@
 
 [Documentation home](README.md) · [Installation](installation.md) · [Ollama setup](local-models.md) · [Security remediation record](SECURITY_REMEDIATION_2026-11-30.md)
 
-Open the [Prism AI interactive browser demo](https://prismai-labs.github.io/Prism-Ai/browser-demo.html). The main site homepage is at [Prism AI](https://prismai-labs.github.io/Prism-Ai/). It runs as a static GitHub Pages site and does not require a Prism account or a download.
+Open the [Prism AI interactive browser demo](https://clearcut-labs.github.io/Prism-Ai/browser-demo.html). The main site homepage is at [Prism AI](https://clearcut-labs.github.io/Prism-Ai/). It runs as a static GitHub Pages site and does not require a Prism account or a download.
 
 ## Visual design and motion
 
@@ -54,7 +54,7 @@ The browser workspace uses the Ollama HTTP API directly from your browser. The m
 3. Allow the hosted Prism website to make browser requests to Ollama. In PowerShell, run:
 
    ```powershell
-   setx OLLAMA_ORIGINS "https://prismai-labs.github.io"
+   setx OLLAMA_ORIGINS "https://clearcut-labs.github.io"
    ```
 
 4. Quit Ollama from its system-tray icon, then start Ollama again so it reads the updated environment variable.
@@ -99,7 +99,7 @@ Use **Settings → Export projects (JSON)** to back up project work. Use **Clear
 
 ## Use the Windows applications
 
-For the full Windows applications, including the native research and LaTeX workflows, download the [latest Prism AI release](https://github.com/prismai-labs/Prism-Ai/releases/latest) and follow the [installation guide](installation.md). The browser workspace is a companion preview and does not replace Prism Chat or Prism Studio.
+For the full Windows applications, including the native research and LaTeX workflows, download the [latest Prism AI release](https://github.com/Clearcut-Labs/Prism-Ai/releases/latest) and follow the [installation guide](installation.md). The browser workspace is a companion preview and does not replace Prism Chat or Prism Studio.
 
 ## Browser security policy and hosting limits
 

@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 
 $version = '3.2.0'
-$downloadUri = 'https://github.com/prismai-labs/Prism-Ai/releases/download/v3.2.0-windows-setup/Prism-3.2.0-Setup.exe'
+$downloadUri = 'https://github.com/Clearcut-Labs/Prism-Ai/releases/download/v3.2.0-windows-setup/Prism-3.2.0-Setup.exe'
 $expectedSha256 = 'dccb7877a81dcfbeb321e5b5335ee0daee1dcdfda44bbbc1572e9465ec35045f'
 $installerPath = Join-Path ([System.IO.Path]::GetTempPath()) "Prism-$version-Setup.exe"
 
