@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Clearcut-Labs/Prism-Ai/releases/latest"><img src="https://img.shields.io/badge/Release-v3.2.0-7c3aed?style=flat-square" alt="Latest documented release v3.2.0"></a>
+  <a href="https://github.com/Clearcut-Labs/Prism-Ai/releases/latest"><img src="https://img.shields.io/github/v/release/Clearcut-Labs/Prism-Ai?display_name=tag&style=flat-square&color=7c3aed" alt="Latest documented release v3.2.0"></a>
   <a href="https://clearcut-labs.github.io/Prism-Ai/browser-demo.html"><img src="https://img.shields.io/badge/Demo-Browser_Workspace-0284c7?style=flat-square" alt="Browser demo"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="MIT license"></a>
   <a href="docs/README.md"><img src="https://img.shields.io/badge/Docs-Handbook-db2777?style=flat-square" alt="Documentation handbook"></a>
@@ -93,6 +93,14 @@ Choose local inference through Ollama or configure a supported cloud provider wi
 </p>
 
 ---
+
+## The Prism workflow
+
+<p align="center">
+  <img src="assets/identity/workflow.svg" width="100%" alt="Animated Prism workflow: sources flow into Prism Chat, continue into Prism Studio, and become finished documents">
+</p>
+
+<p align="center"><sub>Keep your sources close. Keep the final say. Move from collected knowledge to reviewed, typeset work.</sub></p>
 
 ## Install Prism AI for Windows
 
