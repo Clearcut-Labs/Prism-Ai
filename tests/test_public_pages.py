@@ -8,7 +8,7 @@ import xml.etree.ElementTree as ElementTree
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE = "https://prismai-labs.github.io/Prism-Ai/"
+BASE = "https://clearcut-labs.github.io/Prism-Ai/"
 PAGES = ("index.html", "browser-demo.html", "login.html", "workspace.html", "docs/index.html", "security.html", "404.html")
 EXTERNAL_IMAGE_HOSTS = ("raw.githubusercontent.com", "cdn.", "unpkg.com", "jsdelivr", "dudesquad999")
 
@@ -38,7 +38,7 @@ class PagesLinkTest(unittest.TestCase):
                 text = read(name)
                 for href in re.findall(r'href="([^"]*\.md[^"]*)"', text):
                     self.assertTrue(
-                        href.startswith("https://github.com/prismai-labs/Prism-Ai/blob/"),
+                        href.startswith("https://github.com/Clearcut-Labs/Prism-Ai/blob/"),
                         f"{name} links to {href} instead of a rendered GitHub page",
                     )
 

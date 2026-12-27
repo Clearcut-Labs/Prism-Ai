@@ -98,7 +98,7 @@ export function boot({ savedAI, savedWorkspace, prefersLight = false, prefersRed
   const context = {
     document, localStorage, URL, Blob, TextDecoder, AbortController, Date, Math, JSON, Array, Object, String, Number, Boolean, Error,
     crypto: { randomUUID: () => "test-id" },
-    location: { origin: "https://prismai-labs.github.io", pathname: "/Prism-Ai/", hash },
+    location: { origin: "https://clearcut-labs.github.io", pathname: "/Prism-Ai/", hash },
     navigator: { clipboard: { written: [], writeText(text) { this.written.push(String(text)); return Promise.resolve(); } } },
     innerWidth: 1280,
     window: {

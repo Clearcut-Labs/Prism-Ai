@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = json.loads((ROOT / "release-manifest.json").read_text(encoding="utf-8"))
-INSTALLER = f"https://github.com/prismai-labs/Prism-Ai/releases/download/{MANIFEST['tag']}/{MANIFEST['asset']}"
+INSTALLER = f"https://github.com/Clearcut-Labs/Prism-Ai/releases/download/{MANIFEST['tag']}/{MANIFEST['asset']}"
 
 
 class DownloadAndBrandConsistencyTests(unittest.TestCase):
@@ -23,11 +23,11 @@ class DownloadAndBrandConsistencyTests(unittest.TestCase):
     def test_browser_workspace_download_is_direct(self) -> None:
         demo = (ROOT / "browser-demo.html").read_text(encoding="utf-8")
         self.assertIn(INSTALLER, demo)
-        self.assertNotIn('href="https://github.com/prismai-labs/Prism-Ai/releases/latest"', demo)
+        self.assertNotIn('href="https://github.com/Clearcut-Labs/Prism-Ai/releases/latest"', demo)
 
     def test_installer_helper_is_pinned_and_does_not_execute_on_inspection(self) -> None:
         home = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertRegex(home, r"raw\.githubusercontent\.com/prismai-labs/Prism-Ai/[0-9a-f]{40}/scripts/install\.ps1")
+        self.assertRegex(home, r"raw\.githubusercontent\.com/Clearcut-Labs/Prism-Ai/[0-9a-f]{40}/scripts/install\.ps1")
         self.assertIn("Get-Content -LiteralPath $script", home)
         self.assertIn("Review the script before choosing to run it", home)
         self.assertNotIn("Get-Content -LiteralPath $script</pre>\n&amp; $script", home)

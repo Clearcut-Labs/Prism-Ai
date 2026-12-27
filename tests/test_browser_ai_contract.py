@@ -282,7 +282,7 @@ class BrowserAIContractTests(unittest.TestCase):
         self.assertNotIn("[REPLACE: real user testimonial]", landing)
         security_page = (ROOT / "security.html").read_text(encoding="utf-8")
         self.assertNotIn("[REPLACE:", security_page)
-        self.assertIn("https://github.com/prismai-labs/Prism-Ai/security/advisories/new", security_page)
+        self.assertIn("https://github.com/Clearcut-Labs/Prism-Ai/security/advisories/new", security_page)
         for href in re.findall(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>', not_found, re.DOTALL):
             if href.startswith("/Prism-Ai/"):
                 target = href[len("/Prism-Ai/"):].split("#", 1)[0].split("?", 1)[0]
@@ -294,13 +294,13 @@ class BrowserAIContractTests(unittest.TestCase):
         self.assertTrue(banner.is_file())
         self.assertEqual(banner.read_bytes()[:3], b"\xff\xd8\xff")
         index = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn('rel="canonical" href="https://prismai-labs.github.io/Prism-Ai/"', index)
-        self.assertIn('property="og:url" content="https://prismai-labs.github.io/Prism-Ai/"', index)
+        self.assertIn('rel="canonical" href="https://clearcut-labs.github.io/Prism-Ai/"', index)
+        self.assertIn('property="og:url" content="https://clearcut-labs.github.io/Prism-Ai/"', index)
         self.assertIn('name="description"', index)
         self.assertIn('href="browser-demo.html"', index)
         self.assertNotIn('href="browser-demo.html#demo"', index)
         browser_demo = (ROOT / "browser-demo.html").read_text(encoding="utf-8")
-        self.assertIn('rel="canonical" href="https://prismai-labs.github.io/Prism-Ai/browser-demo.html"', browser_demo)
+        self.assertIn('rel="canonical" href="https://clearcut-labs.github.io/Prism-Ai/browser-demo.html"', browser_demo)
         self.assertIn("noscript", browser_demo)
         self.assertIn('rel="icon" type="image/svg+xml" href="assets/images/prism-mark.svg"', index)
         self.assertIn('name="description"', (ROOT / "login.html").read_text(encoding="utf-8"))
@@ -317,7 +317,7 @@ class BrowserAIContractTests(unittest.TestCase):
         self.assertNotIn("Prism-Ai/prism-banner.jpg", index)
         docs_index = (ROOT / "docs/index.html").read_text(encoding="utf-8")
         self.assertNotIn("DudeSquad999/Prism-Ai", docs_index)
-        self.assertIn('rel="canonical" href="https://prismai-labs.github.io/Prism-Ai/docs/index.html"', docs_index)
+        self.assertIn('rel="canonical" href="https://clearcut-labs.github.io/Prism-Ai/docs/index.html"', docs_index)
 
         security = (ROOT / "security.html").read_text(encoding="utf-8")
         for href in re.findall(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>', security, re.DOTALL):

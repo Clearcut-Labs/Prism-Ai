@@ -227,7 +227,7 @@ console.log("Chat behaviour tests passed: send, keyboard, states, clearing, copy
   await run.elements.get("composer").handlers.submit({ preventDefault() {} });
   const html = run.elements.get("view").innerHTML;
   assert.match(html, /class="app-offer"/, "the offer should appear after the first sample answer");
-  assert.match(html, /href="https:\/\/github.com\/prismai-labs\/Prism-Ai\/releases\/download\/v3.2.0-windows-setup\/Prism-3.2.0-Setup.exe"/, "the offer should link to the published installer");
+  assert.match(html, /href="https:\/\/github.com\/Clearcut-Labs\/Prism-Ai\/releases\/download\/v3.2.0-windows-setup\/Prism-3.2.0-Setup.exe"/, "the offer should link to the published installer");
   assert.match(html, /data-action="dismissAppOffer"/, "the offer must be dismissible");
 
   click(run, { action: "dismissAppOffer" });

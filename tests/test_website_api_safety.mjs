@@ -9,7 +9,7 @@ function boot({ overrides = {}, approveRemote = false, response = { message: { c
   const calls = [];
   const confirmations = [];
   const window = {
-    location: { origin: "https://prismai-labs.github.io" },
+    location: { origin: "https://clearcut-labs.github.io" },
     sessionStorage: {
       getItem(key) { return values.get(key) ?? null; },
       setItem(key, value) { values.set(key, value); },

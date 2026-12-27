@@ -117,7 +117,7 @@ class InstallerUrlTests(unittest.TestCase):
 
     def test_homepage_and_browser_demo_link_the_manifest_asset(self) -> None:
         url = (
-            "https://github.com/prismai-labs/Prism-Ai/releases/download/"
+            "https://github.com/Clearcut-Labs/Prism-Ai/releases/download/"
             f"{MANIFEST['tag']}/{MANIFEST['asset']}"
         )
         for page in ("index.html", "browser-demo.html"):
