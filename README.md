@@ -28,7 +28,9 @@ A Windows-first research and academic writing workspace, built by Clearcut Labs.
 ## Demo
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2800&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=%3E+prism+chat+--project+literature-review+%28Ollama%3A+local%29;%3E+prism+studio+open+paper.tex+%2B+references.bib;%3E+tectonic+compile+paper.tex+%E2%86%92+paper.pdf+%280+errors%29" alt="Prism AI workflow terminal demo">
+  <code>prism chat --project literature-review</code><br>
+  <code>prism studio open paper.tex + references.bib</code><br>
+  <code>tectonic compile paper.tex</code>
 </p>
 
 <table>
