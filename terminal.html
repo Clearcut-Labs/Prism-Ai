@@ -52,7 +52,7 @@ const projects=[
 ["Prism Docs","Cross-project documentation hub","https://github.com/Clearcut-Labs/prism-docs"]
 ];
 const stack={org:"Clearcut Labs",languages:["Python","Rust","TypeScript","JavaScript"],local_ai:["Ollama","PyTorch","Hugging Face","PEFT","LoRA"],writing:["Markdown","LaTeX","BibTeX","Tectonic"],tooling:["Git","GitHub Actions","Vite","React","Tkinter"]};
-function line(text,cls="out",html=false){const p=document.createElement("p");p.className="line "+cls;if(html)p.innerHTML=text;else p.textContent=text;log.append(p);log.scrollTop=log.scrollHeight}
+function line(text,cls="out"){const p=document.createElement("p");p.className="line "+cls;p.textContent=text;log.append(p);log.scrollTop=log.scrollHeight}
 function prompt(cmd){line("$ "+cmd,"prompt")}
 function run(raw){const cmd=raw.trim();if(!cmd)return;prompt(cmd);const c=cmd.toLowerCase();
 if(c==="help"){line("Available commands: whoami, cat stack.json, ls -la projects/, stats, streak, ./secret.sh, clear");}
