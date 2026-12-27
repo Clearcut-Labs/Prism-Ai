@@ -16,7 +16,7 @@
   <a href="docs/README.md"><img src="https://img.shields.io/badge/Docs-Handbook-db2777?style=flat-square" alt="Handbook"></a>
 </p>
 
-> Latest published Windows release documented in this README is **v3.2.0**. Verify the installer against the published [SHA256SUMS](SHA256SUMS) file before running it. The SHA-256 digest is `dccb7877a81dcfbeb321e5b5335ee0daee1dcdfda44bbbc1572e9465ec35045f`.
+> latest published Windows release documented in this README is **v3.2.0**. Verify the installer against the published [SHA256SUMS](SHA256SUMS) file before running it. The SHA-256 digest is `dccb7877a81dcfbeb321e5b5335ee0daee1dcdfda44bbbc1572e9465ec35045f`.
 
 <p align="center">
   <a href="#demo">Demo</a> •
