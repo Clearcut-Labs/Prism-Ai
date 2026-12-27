@@ -1,12 +1,9 @@
-<p align="center">
-  <img src="assets/identity/prism-logo.jpg" width="180" alt="Prism AI logo — purple prism with pink, yellow and green rays">
-</p>
+# Prism AI
 
-<h1 align="center">Prism AI</h1>
+A Windows-first research and academic writing workspace, built by Clearcut Labs.
 
 <p align="center">
-  <strong>From messy research notes to publication-ready LaTeX — local-first on Windows.</strong><br>
-  Built by <a href="https://github.com/clearcut-labs">Clearcut Labs</a>
+  <img src="prism-banner.jpg" width="100%" alt="Prism AI brand banner">
 </p>
 
 <p align="center">
@@ -54,6 +51,26 @@
 </table>
 
 <p align="center"><em>Both images show sample-mode browser previews, not screenshots of the packaged Windows applications. Click either preview to explore that browser workflow.</em></p>
+
+---
+
+## Install Prism AI for Windows
+
+Download the published installer from the [latest GitHub release](https://github.com/Clearcut-Labs/Prism-Ai/releases/latest). Before running it, download and inspect the pinned PowerShell helper:
+
+```powershell
+$script = Join-Path $env:TEMP "install-prism-ai.ps1"
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/Clearcut-Labs/Prism-Ai/Main/scripts/install.ps1" -OutFile $script
+Get-Content $script
+```
+
+Only after reviewing the script, run it:
+
+```powershell
+& $script
+```
+
+The helper verifies the published SHA-256 digest before installation. You can also compare the installer against [SHA256SUMS](SHA256SUMS) yourself.
 
 ---
 
@@ -119,7 +136,7 @@ flowchart LR
 
   - The interactive browser demo does **not** include live web search, source retrieval, citation verification, or built-in cloud AI providers.
   - The Chat + Studio preview uses simulated sign-in and browser-local data (`localStorage`), with mock AI/database/PDF behaviors by default.
-  - Optional provider calls from the browser preview send prompts and supplied keys directly from browser JavaScript to the configured endpoint—do not use a key you cannot expose to same-origin browser JS.
+  - Optional provider calls from the browser preview send prompts and supplied keys directly from browser JavaScript to the configured endpoint-do not use a key you cannot expose to same-origin browser JS.
   - Read the [browser workspace guide](docs/browser-demo.md) for connection instructions and full limitations.
 
 </details>
@@ -142,7 +159,7 @@ flowchart LR
 ## Project Status, Transparency & Community
 
 - **Repository scope:** This public repository contains the browser workspace, documentation, project records, and repository automation. It does **not** currently contain the complete source code for the packaged Windows applications.
-- **License:** The [MIT License](LICENSE) applies to files in this repository and does not automatically cover omitted components, third-party software, or separately distributed assets.
+- **License: MIT.** The [MIT License](LICENSE) applies to files in this repository and does not automatically cover omitted components, third-party software, or separately distributed assets.
 - **History:** Prism AI began as an educational PyTorch Transformer prototype ([v1.0.0 release notes](docs/releases/v1.0.0.md)); the current product is the Windows research and writing workspace.
 
 **Community & Support:** [Issues](https://github.com/clearcut-labs/Prism-Ai/issues) · [Discussions](https://github.com/clearcut-labs/Prism-Ai/discussions) · [r/PrismAIApp](https://www.reddit.com/r/PrismAIApp/) · [Instagram (@prismhq.ai)](https://www.instagram.com/prismhq.ai/) · [DEV.to](https://dev.to/prismaidev) · [Support Policy](docs/support.md)
