@@ -1,16 +1,19 @@
 # Prism AI
 
 <p align="center">
-  <strong>Your research. Your writing. Your AI.</strong><br>
   A Windows-first research and academic writing workspace, built by Clearcut Labs.
 </p>
 
 <p align="center">
-  <img src="prism-banner.jpg" width="100%" alt="Prism AI brand banner">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/identity/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/identity/hero-light.svg">
+    <img src="assets/identity/hero-dark.svg" width="100%" alt="Prism AI research and writing workspace">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Clearcut-Labs/Prism-Ai/releases/latest"><img src="https://img.shields.io/github/v/release/Clearcut-Labs/Prism-Ai?display_name=tag&style=flat-square&color=7c3aed" alt="Latest documented release v3.2.0"></a>
+  <a href="https://github.com/Clearcut-Labs/Prism-Ai/releases/latest"><img src="https://img.shields.io/github/v/release/Clearcut-Labs/Prism-Ai?display_name=tag&style=flat-square&color=7c3aed" alt="Latest GitHub release"></a>
   <a href="https://clearcut-labs.github.io/Prism-Ai/browser-demo.html"><img src="https://img.shields.io/badge/Demo-Browser_Workspace-0284c7?style=flat-square" alt="Browser demo"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="MIT license"></a>
   <a href="docs/README.md"><img src="https://img.shields.io/badge/Docs-Handbook-db2777?style=flat-square" alt="Documentation handbook"></a>
@@ -29,7 +32,7 @@
 
 ## What is Prism AI?
 
-Prism brings research and writing into one connected workspace. Organize projects, conversations, source notes, and Markdown drafts in **Prism Chat**. Move into **Prism Studio** to write LaTeX papers and presentations, manage BibTeX references, review proposed AI edits, and compile PDFs.
+**One workspace, two connected modes.** Use **Prism Chat** to organize projects, conversations, source notes, and Markdown drafts. Move into **Prism Studio** to write LaTeX papers and presentations, manage BibTeX references, review proposed AI edits, and compile PDFs.
 
 Choose local inference through Ollama or configure a supported cloud provider with your own API key. You choose the AI provider and stay in control of the work.
 
