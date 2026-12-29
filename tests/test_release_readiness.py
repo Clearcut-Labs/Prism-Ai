@@ -28,7 +28,7 @@ class ReleaseReadinessHelperTests(unittest.TestCase):
 
     def test_accepts_the_reviewed_pinned_installer_helper(self) -> None:
         readme = """
-        Invoke-WebRequest -Uri "https://raw.githubusercontent.com/Clearcut-Labs/Prism-Ai/Main/scripts/install.ps1" -OutFile $script
+        Invoke-WebRequest -Uri "https://raw.githubusercontent.com/Clearcut-Labs/Prism-Ai/e722fe8d329b9c5b131faaf113e37d1f03cad548/scripts/install.ps1" -OutFile $script
         Get-Content $script
         & $script
         """
@@ -40,7 +40,7 @@ class ReleaseReadinessHelperTests(unittest.TestCase):
 
     def test_rejects_pinned_download_without_inspection_and_execution(self) -> None:
         readme = """
-        Invoke-WebRequest -Uri "https://raw.githubusercontent.com/Clearcut-Labs/Prism-Ai/Main/scripts/install.ps1" -OutFile $script
+        Invoke-WebRequest -Uri "https://raw.githubusercontent.com/Clearcut-Labs/Prism-Ai/e722fe8d329b9c5b131faaf113e37d1f03cad548/scripts/install.ps1" -OutFile $script
         & $script
         """
         self.assertFalse(has_windows_installer(readme))
