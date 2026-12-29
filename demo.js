@@ -10,9 +10,9 @@
   // the byte count so the page can never show a size the release does not have.
   const release = {
     version: '3.2.0',
-    bytes: 31143162,
-    sha256Short: 'dccb7877…35045f',
-    installerUrl: 'https://github.com/Clearcut-Labs/Prism-Ai/releases/download/v3.2.0-windows-setup/Prism-3.2.0-Setup.exe',
+    bytes: 31165988,
+    sha256Short: 'ac926c6c…2ef94e',
+    installerUrl: 'https://github.com/Clearcut-Labs/Prism-Ai/releases/download/v3.2.0-windows-setup-2/Prism-3.2.0-Setup.exe',
     sumsUrl: 'https://github.com/Clearcut-Labs/Prism-Ai/blob/Main/SHA256SUMS',
     releaseUrl: 'https://github.com/Clearcut-Labs/Prism-Ai/releases/latest',
     changelogUrl: 'https://github.com/Clearcut-Labs/Prism-Ai/blob/Main/CHANGELOG.md',
