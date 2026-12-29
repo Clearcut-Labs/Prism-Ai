@@ -110,6 +110,7 @@ Choose local inference through Ollama or configure a supported cloud provider wi
 <blockquote>
   <strong>Current installer:</strong> Prism AI 3.2.0 security update.<br>
   <strong>Release:</strong> <a href="https://github.com/Clearcut-Labs/Prism-Ai/releases/tag/v3.2.0-windows-setup-2">v3.2.0-windows-setup-2</a><br>
+  <strong>SHA-256:</strong> `ac926c6c4349af37ceca3d3e76f14839cd14bfd6e1b36ae77a7f1a1fdc2ef94e`<br>
   <strong>Download:</strong> <a href="https://github.com/Clearcut-Labs/Prism-Ai/releases/download/v3.2.0-windows-setup-2/Prism-3.2.0-Setup.exe">Prism-3.2.0-Setup.exe</a>
 </blockquote>
 
