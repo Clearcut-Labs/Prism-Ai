@@ -13,6 +13,10 @@
 </p>
 
 <p align="center">
+  <img src="prism-banner.jpg" width="100%" alt="Prism AI banner">
+</p>
+
+<p align="center">
   <a href="https://github.com/Clearcut-Labs/Prism-Ai/releases/latest"><img src="https://img.shields.io/github/v/release/Clearcut-Labs/Prism-Ai?display_name=tag&style=flat-square&color=7c3aed" alt="Latest GitHub release"></a>
   <a href="https://clearcut-labs.github.io/Prism-Ai/browser-demo.html"><img src="https://img.shields.io/badge/Demo-Browser_Workspace-0284c7?style=flat-square" alt="Browser demo"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="MIT license"></a>
@@ -113,6 +117,20 @@ Choose local inference through Ollama or configure a supported cloud provider wi
   <strong>SHA-256:</strong> `ac926c6c4349af37ceca3d3e76f14839cd14bfd6e1b36ae77a7f1a1fdc2ef94e`<br>
   <strong>Download:</strong> <a href="https://github.com/Clearcut-Labs/Prism-Ai/releases/download/v3.2.0-windows-setup-2/Prism-3.2.0-Setup.exe">Prism-3.2.0-Setup.exe</a>
 </blockquote>
+
+### Optional pinned PowerShell installer helper
+
+The helper below is pinned to an immutable repository commit. Download it, inspect its contents, and only then run it:
+
+```powershell
+$script = Join-Path $PWD "prism-install.ps1"
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/Clearcut-Labs/Prism-Ai/e722fe8d329b9c5b131faaf113e37d1f03cad548/scripts/install.ps1" -OutFile $script
+Get-Content $script
+# Run only after reviewing the downloaded script.
+& $script
+```
+
+The helper verifies the installer SHA-256 before launching it. The commit pin should be updated only after reviewing a change to `scripts/install.ps1`.
 
 1. Download `Prism-3.2.0-Setup.exe` from the [security update release](https://github.com/Clearcut-Labs/Prism-Ai/releases/tag/v3.2.0-windows-setup-2).
 2. Open PowerShell in the folder where you downloaded the installer.
