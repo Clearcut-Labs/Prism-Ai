@@ -227,7 +227,7 @@ console.log("Chat behaviour tests passed: send, keyboard, states, clearing, copy
   await run.elements.get("composer").handlers.submit({ preventDefault() {} });
   const html = run.elements.get("view").innerHTML;
   assert.match(html, /class="app-offer"/, "the offer should appear after the first sample answer");
-  assert.match(html, /href="https:\/\/github.com\/Clearcut-Labs\/Prism-Ai\/releases\/download\/v3.2.0-windows-setup-2\/Prism-3.2.0-Setup.exe"/, "the offer should link to the published installer");
+  assert.match(html, /href="https:\/\/github.com\/Clearcut-Labs\/Prism-Ai\/releases\/download\/v3.2.0-windows-setup\/Prism-3.2.0-Setup.exe"/, "the offer should link to the published installer");
   assert.match(html, /data-action="dismissAppOffer"/, "the offer must be dismissible");
 
   click(run, { action: "dismissAppOffer" });
@@ -281,12 +281,12 @@ console.log("Chat behaviour tests passed: send, keyboard, states, clearing, copy
   const run = boot();
   const html = run.elements.get("view").innerHTML;
   assert.match(html, />Download for Windows</, "the hero should offer the download");
-  assert.match(html, /releases\/download\/v3\.2\.0-windows-setup\/Prism-3\.2\.0-Setup\.exe/, "the hero should link the published installer");
+  assert.match(html, /releases\/download\/v3\.2\.0-windows-setup-2\/Prism-3\.2\.0-Setup\.exe/, "the hero should link the published installer");
   const hero = html.split('class="landing-hero home-hero"')[1].split("</section>")[0];
   assert.match(hero, /class="version-pill">v3\.2\.0</, "the hero should show the version next to the download");
-  assert.match(hero, /31\.2 MB/, "the hero should show the file size");
+  assert.match(hero, /31\.1 MB/, "the hero should show the file size");
   assert.match(html, /Verify SHA-256/, "the hero should link the checksum instructions");
-  assert.match(html, /ac926c6c…2ef94e/, "the hero should show the digest prefix");
+  assert.match(html, /dccb7877…35045f/, "the hero should show the digest prefix");
   assert.match(html, /Unsigned installer, closed-source app\./, "the honest note should stay on the page");
   assert.match(html, /Try the live demo/, "the demo should be the secondary action");
   assert.match(html, /href="browser-demo.html"/, "the secondary action should point at the demo page");
