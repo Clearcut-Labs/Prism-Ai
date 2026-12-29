@@ -45,7 +45,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
-- The documented Windows release is Prism 3.2.0, published as `Prism-3.2.0-Setup.exe` under tag `v3.2.0-windows-setup` (SHA-256 `dccb7877a81dcfbeb321e5b5335ee0daee1dcdfda44bbbc1572e9465ec35045f`). `release-manifest.json`, `SHA256SUMS`, `scripts/install.ps1`, the landing page and the installation documentation now agree on it.
+- The documented Windows release is Prism 3.2.0, published as `Prism-3.2.0-Setup.exe` under tag `v3.2.0-windows-setup-2` (SHA-256 `ac926c6c4349af37ceca3d3e76f14839cd14bfd6e1b36ae77a7f1a1fdc2ef94e`). `release-manifest.json`, `SHA256SUMS`, `scripts/install.ps1`, the landing page and the installation documentation now agree on it.
 - Added [release notes for 3.2.0](docs/releases/v3.2.0.md); the 3.1.0 notes are now marked as the previous release.
 
 ### Fixed
